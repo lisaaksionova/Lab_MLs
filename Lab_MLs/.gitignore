@@ -1,0 +1,6 @@
+.ipynb_checkpoints/
+results_ml_practice_3/
+data/
+*.pkl
+lab_5/data/
+__pycache__/
